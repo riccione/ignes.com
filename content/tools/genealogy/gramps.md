@@ -8,6 +8,7 @@ license: GPL-2.0-or-later
 website: https://gramps-project.org/
 github: https://github.com/gramps-project/gramps
 replaces: ["Family Tree Maker", "RootsMagic", "Legacy Family Tree", "MacFamilyTree", "Ancestry", "MyHeritage"]
+foss_alternatives: ["GEDKeeper", "Stemma Flow"]
 ---
 
 {{< tool-info >}}
